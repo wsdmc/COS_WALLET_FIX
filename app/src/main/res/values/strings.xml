@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">COS WALLET FIX</string>
+    <string name="xposed_desc">钱包修复</string>
+</resources>

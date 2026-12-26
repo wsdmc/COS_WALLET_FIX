@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="module_scope">
+        <item>android</item>
+        <item>com.finshell.wallet</item>
+        <item>com.heytap.tas</item>
+        <item>com.unionpay.tsmservice</item>
+        <item>com.oplus.eid</item>
+        <item>com.android.se</item>
+        <item>com.android.nfc</item>
+        <item>com.android.settings</item>
+        <item>com.miui.tsmclient</item>
+    </string-array>
+</resources>
